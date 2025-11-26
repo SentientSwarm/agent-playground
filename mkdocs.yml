@@ -1,0 +1,53 @@
+site_name: agent-playground
+repo_url: https://github.com/jxstanford/agent-playground
+site_url: https://jxstanford.github.io/agent-playground
+site_description: 
+site_author: John Stanford
+edit_uri: edit/main/docs/
+repo_name: jxstanford/agent-playground
+copyright: Maintained by <a href="https://jxstanford.com">jxstanford</a>.
+
+nav:
+  - Home: index.md
+  - Frameworks: frameworks.md
+  - Modules: modules.md
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [agent_playground]
+theme:
+  name: material
+  feature:
+    tabs: true
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: deep orange
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  icon:
+    repo: fontawesome/brands/github
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/jxstanford/agent-playground
+    - icon: fontawesome/brands/python
+      link: https://pypi.org/project/agent-playground
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
