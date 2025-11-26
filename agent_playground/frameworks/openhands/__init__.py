@@ -3,7 +3,7 @@
 OpenHands is an autonomous software development agent framework
 that can write, test, and debug code.
 
-Install with: pip install agent-playground[openhands]
+Install with: uv pip install agent-playground[openhands]
 
 See: https://github.com/All-Hands-AI/OpenHands
 """

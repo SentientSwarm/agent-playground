@@ -98,7 +98,7 @@ class LangGraphTool(BaseTool):
         except ImportError as e:
             raise ImportError(
                 "langchain-core is required for LangChain tool conversion. "
-                "Install it with: pip install agent-playground[langgraph]"
+                "Install it with: uv pip install agent-playground[langgraph]"
             ) from e
 
         return StructuredTool.from_function(

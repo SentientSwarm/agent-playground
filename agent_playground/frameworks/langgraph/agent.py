@@ -56,7 +56,7 @@ class LangGraphAgent(BaseAgent):
         if not LANGGRAPH_AVAILABLE:
             raise ImportError(
                 "LangGraph is not installed. "
-                "Install it with: pip install agent-playground[langgraph]"
+                "Install it with: uv pip install agent-playground[langgraph]"
             )
 
         self.config = config or LangGraphConfig()

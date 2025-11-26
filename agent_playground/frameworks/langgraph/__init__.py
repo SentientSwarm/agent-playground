@@ -3,7 +3,7 @@
 LangGraph provides stateful agent workflows with graph-based orchestration,
 built on top of LangChain.
 
-Install with: pip install agent-playground[langgraph]
+Install with: uv pip install agent-playground[langgraph]
 
 See: https://github.com/langchain-ai/langgraph
 """

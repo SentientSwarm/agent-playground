@@ -7,11 +7,11 @@ This package provides adapters for multiple agent frameworks:
 - Agno: Lightweight agent framework
 
 Each framework is available as an optional dependency:
-    pip install agent-playground[beeai]
-    pip install agent-playground[langgraph]
-    pip install agent-playground[openhands]
-    pip install agent-playground[agno]
-    pip install agent-playground[all]  # Install all frameworks
+    uv pip install agent-playground[beeai]
+    uv pip install agent-playground[langgraph]
+    uv pip install agent-playground[openhands]
+    uv pip install agent-playground[agno]
+    uv pip install agent-playground[all]  # Install all frameworks
 """
 
 from agent_playground.frameworks.base import Agent, FrameworkConfig, Memory, Tool

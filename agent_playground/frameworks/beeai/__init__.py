@@ -3,7 +3,7 @@
 BeeAI is a multi-agent orchestration framework with workflows, tools,
 RAG, and multi-protocol serving (A2A, MCP).
 
-Install with: pip install agent-playground[beeai]
+Install with: uv pip install agent-playground[beeai]
 
 See: https://github.com/i-am-bee/beeai-framework
 """

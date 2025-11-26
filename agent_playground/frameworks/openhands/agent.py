@@ -59,7 +59,7 @@ class OpenHandsAgent(BaseAgent):
         if not OPENHANDS_AVAILABLE:
             raise ImportError(
                 "OpenHands is not installed. "
-                "Install it with: pip install agent-playground[openhands]"
+                "Install it with: uv pip install agent-playground[openhands]"
             )
 
         self.config = config or OpenHandsConfig()

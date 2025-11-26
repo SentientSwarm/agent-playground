@@ -19,6 +19,8 @@ classifiers = [
 dependencies = [
     "pydantic>=2.10.2",
     "pydantic-settings>=2.6.1",
+    "typer>=0.9.0",
+    "rich>=13.0.0",
 ]
 
 [project.optional-dependencies]
@@ -37,9 +39,15 @@ openhands = [
 agno = [
     "agno>=0.1.0",
 ]
-all = [
-    "agent-playground[beeai,langgraph,agno]",
+agentscope = [
+    "agentscope>=1.0.0",
 ]
+all = [
+    "agent-playground[beeai,langgraph,agno,agentscope]",
+]
+
+[project.scripts]
+agent = "agent_playground.cli.main:app"
 
 [project.urls]
 Homepage = "https://jxstanford.github.io/agent-playground/"
@@ -91,6 +99,14 @@ module = [
     "openhands.*",
     "agno",
     "agno.*",
+    "agentscope",
+    "agentscope.*",
+    "typer",
+    "typer.*",
+    "rich",
+    "rich.*",
+    "prompt_toolkit",
+    "prompt_toolkit.*",
 ]
 ignore_missing_imports = true
 
@@ -147,13 +163,16 @@ ignore = [
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["S101"]
+# CLI commands have higher complexity due to many options and branches
+"agent_playground/cli/commands/*" = ["C901"]
 
 [tool.ruff.format]
 preview = true
 
 [tool.deptry.per_rule_ignores]
 # openhands is imported for availability check but not on PyPI yet
-DEP001 = ["openhands"]
+# prompt_toolkit is an optional enhancement for CLI chat
+DEP001 = ["openhands", "prompt_toolkit"]
 # langchain-openai is a recommended dep for langgraph users
 DEP002 = ["langchain-openai"]
 

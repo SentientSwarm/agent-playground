@@ -56,7 +56,7 @@ class BeeAIAgent(BaseAgent):
         if not BEEAI_AVAILABLE:
             raise ImportError(
                 "BeeAI framework is not installed. "
-                "Install it with: pip install agent-playground[beeai]"
+                "Install it with: uv pip install agent-playground[beeai]"
             )
 
         self.config = config or BeeAIConfig()

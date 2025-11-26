@@ -56,7 +56,7 @@ class AgnoAgent(BaseAgent):
         if not AGNO_AVAILABLE:
             raise ImportError(
                 "Agno is not installed. "
-                "Install it with: pip install agent-playground[agno]"
+                "Install it with: uv pip install agent-playground[agno]"
             )
 
         self.config = config or AgnoConfig()

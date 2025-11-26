@@ -3,7 +3,7 @@
 Agno is a lightweight, fast agent framework designed for simplicity
 and ease of use.
 
-Install with: pip install agent-playground[agno]
+Install with: uv pip install agent-playground[agno]
 
 See: https://github.com/agno-agi/agno
 """
