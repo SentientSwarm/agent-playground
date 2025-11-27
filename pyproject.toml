@@ -21,16 +21,20 @@ dependencies = [
     "pydantic-settings>=2.6.1",
     "typer>=0.9.0",
     "rich>=13.0.0",
+    "gitpython>=3.1.0",
+    "anthropic>=0.40.0",
+    "httpx>=0.27.0",
 ]
 
 [project.optional-dependencies]
 beeai = [
     "beeai-framework>=0.1.0",
+    "langchain-anthropic>=0.3.0",
 ]
 langgraph = [
     "langgraph>=0.2.0",
     "langchain-core>=0.3.0",
-    "langchain-openai>=0.2.0",
+    "langchain-anthropic>=0.3.0",
 ]
 openhands = [
     # OpenHands is typically installed from source or specific release
@@ -95,6 +99,8 @@ module = [
     "langgraph.*",
     "langchain_core",
     "langchain_core.*",
+    "langchain_anthropic",
+    "langchain_anthropic.*",
     "openhands",
     "openhands.*",
     "agno",
@@ -107,6 +113,12 @@ module = [
     "rich.*",
     "prompt_toolkit",
     "prompt_toolkit.*",
+    "git",
+    "git.*",
+    "anthropic",
+    "anthropic.*",
+    "httpx",
+    "httpx.*",
 ]
 ignore_missing_imports = true
 
@@ -173,8 +185,8 @@ preview = true
 # openhands is imported for availability check but not on PyPI yet
 # prompt_toolkit is an optional enhancement for CLI chat
 DEP001 = ["openhands", "prompt_toolkit"]
-# langchain-openai is a recommended dep for langgraph users
-DEP002 = ["langchain-openai"]
+# langchain-anthropic is needed for langgraph Claude integration
+DEP002 = ["langchain-anthropic"]
 
 [tool.coverage.report]
 skip_empty = true

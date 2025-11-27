@@ -7,7 +7,7 @@ from typing import Annotated
 import typer
 from typer import Option
 
-from agent_playground.cli.commands import chat, compare, list_cmd, run
+from agent_playground.cli.commands import chat, compare, list_cmd, review, run
 
 # Create main app
 app = typer.Typer(
@@ -21,6 +21,7 @@ app.add_typer(list_cmd.app, name="list")
 app.command(name="run")(run.run_command)
 app.command(name="compare")(compare.compare_command)
 app.command(name="chat")(chat.chat_command)
+app.command(name="review")(review.review_command)
 
 
 def version_callback(value: bool) -> None:
